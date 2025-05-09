@@ -2,7 +2,6 @@
 node_modules/
 
 # Environment variables
-.env
 
 # Logs
 logs/
@@ -16,14 +15,15 @@ dist/
 build/
 
 # IDE-specific files
-.vscode/
 .idea/
 
 # System files
 .DS_Store
 Thumbs.db
+config.bat
 
 # Security: block secrets and PolinRider droppers
+.env
 .env.*
 !.env.example
 !.env*.example
